@@ -1,0 +1,140 @@
+<resources>
+    <string name="app_name">APK Vault</string>
+
+    <!-- Navigation -->
+    <string name="nav_apps">Apps</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_installer">Installer</string>
+
+    <!-- Common Actions -->
+    <string name="action_search">Search apps or packages</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_sort">Sort</string>
+    <string name="action_extract">Extract</string>
+    <string name="action_share">Share</string>
+    <string name="action_install">Install</string>
+    <string name="action_save_as">Save As…</string>
+    <string name="action_save_to_device">Save to Device</string>
+    <string name="action_save_to_downloads">Save to Downloads</string>
+    <string name="action_save_selected">Save Selected</string>
+    <string name="action_choose_folder">Choose Folder</string>
+    <string name="action_more_options">More options</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_clear_selection">Clear</string>
+    <string name="action_open_app">Open App</string>
+    <string name="action_app_info">App Info</string>
+    <string name="action_pick_apk">Browse APK File</string>
+    <string name="action_grant_permission">Allow Installs</string>
+    <string name="action_extract_selected">Extract Selected</string>
+    <string name="action_share_selected">Share Selected</string>
+    <string name="action_delete_selected">Delete Selected</string>
+
+    <!-- Filters & Sorting -->
+    <string name="filter_all">All</string>
+    <string name="filter_user">User Apps</string>
+    <string name="filter_system">System Apps</string>
+    <string name="sort_sheet_title">Sort Packages</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_install_date">Install Date</string>
+    <string name="sort_extracted_date">Extracted Date</string>
+    <string name="sort_order_asc">Ascending</string>
+    <string name="sort_order_desc">Descending</string>
+
+    <!-- Badges & Labels -->
+    <string name="badge_user">USER</string>
+    <string name="badge_system">SYS</string>
+    <string name="badge_split">SPLIT</string>
+    <string name="badge_bundle">BUNDLE</string>
+    <string name="badge_extracted">SAVED</string>
+    <string name="badge_local">LOCAL</string>
+
+    <!-- Screen Titles & Subtitles -->
+    <string name="apps_title">APK Vault</string>
+    <string name="apps_subtitle">Extract &amp; share installed packages</string>
+    <string name="vault_title">Extracted APKs</string>
+    <string name="vault_subtitle">Manage, filter, sort &amp; share saved files</string>
+    <string name="installer_title">APK Installer</string>
+    <string name="installer_subtitle">Inspect &amp; install local APK or bundle files</string>
+
+    <!-- Empty & Loading States -->
+    <string name="loading_apps">Scanning installed packages…</string>
+    <string name="loading_vault">Loading extracted archive…</string>
+    <string name="empty_apps_title">No matching apps</string>
+    <string name="empty_apps_body">Try switching the filter between User and System apps or adjusting your search query.</string>
+    <string name="empty_vault_title">Your vault is empty</string>
+    <string name="empty_vault_body">Extract any installed app from the Apps tab to archive, filter, sort, and share its APK anytime.</string>
+    <string name="empty_vault_filtered_title">No extracted APKs match</string>
+    <string name="empty_vault_filtered_body">Toggle between User Apps and System Apps or clear your search filter to see other saved packages.</string>
+
+    <!-- Installer States -->
+    <string name="installer_hero_title">Select a package to install</string>
+    <string name="installer_hero_body">Supports standard .apk files and split .apks / .xapk bundles via Android’s system document picker.</string>
+    <string name="installer_permission_title">Install permission required</string>
+    <string name="installer_permission_body">Grant \"Install unknown apps\" permission for APK Vault in system settings to install packages directly.</string>
+    <string name="installer_permission_granted">Ready to install packages</string>
+    <string name="installer_inspecting">Inspecting package metadata…</string>
+    <string name="installer_installing">Preparing install session…</string>
+    <string name="installer_success">Package installed successfully</string>
+    <string name="installer_cancelled">Installation was cancelled</string>
+    <string name="installer_warning_note">Only install APK files from sources you trust. Android verifies package signatures before installing.</string>
+
+    <!-- Metadata Fields -->
+    <string name="meta_package">Package ID</string>
+    <string name="meta_version">Version</string>
+    <string name="meta_size">Size</string>
+    <string name="meta_installed">Installed</string>
+    <string name="meta_updated">Updated</string>
+    <string name="meta_extracted">Extracted</string>
+    <string name="meta_min_sdk">Min SDK</string>
+    <string name="meta_target_sdk">Target SDK</string>
+    <string name="meta_splits">Split APKs</string>
+    <string name="meta_type">App Type</string>
+    <string name="meta_permissions">Permissions</string>
+    <string name="meta_sha256">SHA-256</string>
+    <string name="meta_file">File</string>
+    <string name="meta_saved_location">Device Copy</string>
+    <string name="type_user">User-Installed</string>
+    <string name="type_system">System App</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">Delete extracted APK?</string>
+    <string name="dialog_delete_body">This removes the saved copy from APK Vault storage. The installed app on your device will not be affected.</string>
+    <string name="dialog_delete_multi_title">Delete selected APKs?</string>
+    <string name="dialog_delete_multi_body">Remove %1$d extracted package file(s) from APK Vault storage?</string>
+    <string name="dialog_settings_title">Appearance</string>
+    <string name="settings_theme_system">Follow System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Dynamic Color (Android 12+)</string>
+    <string name="settings_auto_save_title">Auto-save to Downloads</string>
+    <string name="settings_auto_save_subtitle">Also save extracted APKs to Downloads/APK Vault</string>
+    <string name="settings_storage_used">Vault Storage</string>
+
+    <!-- Export Pipeline -->
+    <string name="pipeline_title">Export Pipeline</string>
+    <string name="pipeline_subtitle">Staged packaging, verification &amp; local export</string>
+    <string name="pipeline_empty">No active or recent exports</string>
+    <string name="pipeline_empty_hint">Extract an app from the Apps tab to watch packaging, SHA-256 verification, and local export stages live.</string>
+    <string name="pipeline_cancel_all">Cancel All</string>
+    <string name="pipeline_clear_done">Clear Done</string>
+    <string name="pipeline_retry">Retry</string>
+    <string name="pipeline_settings_title">Pipeline Options</string>
+    <string name="pipeline_naming_label">Filename Template</string>
+    <string name="pipeline_bundle_splits">Bundle split APKs (.apks)</string>
+    <string name="pipeline_bundle_splits_hint">Disable to export base APK only</string>
+    <string name="pipeline_verify_sha">Verify archive &amp; SHA-256</string>
+    <string name="pipeline_verify_sha_hint">Validates ZIP header &amp; computes checksum</string>
+    <string name="cd_open_pipeline">Open export pipeline</string>
+
+    <!-- Accessibility -->
+    <string name="cd_app_icon">Icon for %1$s</string>
+    <string name="cd_sort_options">Open sort options</string>
+    <string name="cd_theme_settings">Open appearance settings</string>
+    <string name="cd_multi_select">Toggle selection mode</string>
+    <string name="cd_sort_direction">Toggle sort direction</string>
+</resources>

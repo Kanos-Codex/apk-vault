@@ -1,0 +1,6 @@
+{
+  "name": "APK Vault",
+  "description": "Extract, filter, sort, share, and install Android APK and split bundle packages with a clean Material Design 3 interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
